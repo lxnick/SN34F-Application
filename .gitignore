@@ -1,0 +1,76 @@
+# =========================================================
+# Keil MDK-ARM build output
+# =========================================================
+
+# Build folders
+/Objects/
+/Listings/
+/DebugConfig/
+
+# Output files
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.o
+*.crf
+*.dep
+*.sct
+
+# ARM Compiler intermediate
+*.bak
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.htm
+
+# CMSIS / Event Recorder
+*.scvd
+
+# =========================================================
+# Keil project user-specific files (DO NOT TRACK)
+# =========================================================
+
+*.uvoptx
+*.uvopt
+*.uvgui.*
+*.tmp
+
+# =========================================================
+# Flash / Programming logs
+# =========================================================
+
+*.log
+*.txt
+JLinkLog.txt
+
+# =========================================================
+# Keil Pack installer cache (if accidentally copied)
+# =========================================================
+
+*.pack
+*.pdsc
+
+# =========================================================
+# Windows junk
+# =========================================================
+
+Thumbs.db
+Desktop.ini
+*.DS_Store
+
+# =========================================================
+# VSCode (if you open Keil project with VSCode)
+# =========================================================
+
+.vscode/
+
+# =========================================================
+# Python tools (if you use trimming scripts)
+# =========================================================
+
+__pycache__/
+*.pyc
